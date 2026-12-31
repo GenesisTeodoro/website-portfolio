@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    document.documentElement.classList.remove("no-js");
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || (!t && window.matchMedia("(prefers-color-scheme: light)").matches)) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genesis Teodoro | Software Engineer</title>
+  <meta name="description" content="Genesis John U. Teodoro: Software Engineer with 6 years of experience building scalable backend systems with Java, Spring Boot, and Microservices for banking and financial services." />
+  <meta property="og:title" content="Genesis Teodoro | Software Engineer" />
+  <meta property="og:description" content="Backend engineer specializing in Java, Spring Boot, and Microservices for banking and fintech." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2338bdf8'/><text x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%230b1120'>GT</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Home"><span class="mono">&lt;</span>GT<span class="mono">/&gt;</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="btn btn--small">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow mono">Hi, my name is</p>
+        <h1 class="hero__name">Genesis John U. Teodoro.</h1>
+        <h2 class="hero__tagline">I build reliable backend systems for <span class="accent">banking &amp; fintech</span>.</h2>
+        <p class="hero__lede">
+          Software Engineer with <strong>6 years</strong> of experience designing and delivering scalable,
+          maintainable software with Java, Spring Boot, and Microservices.
+        </p>
+        <div class="hero__cta">
+          <a href="#experience" class="btn">View my work</a>
+          <a href="mailto:genesteodoro@gmail.com" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <ul class="hero__meta">
+          <li>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Antipolo City, Rizal, PH
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            Software Engineer III @ Exist Software Labs
+          </li>
+        </ul>
+      </div>
+      <div class="hero__code" aria-hidden="true">
+        <pre class="mono"><code><span class="k">@RestController</span>
+<span class="k">public class</span> <span class="t">Engineer</span> {
+  <span class="k">private final</span> <span class="t">String</span> name = <span class="s">"Genesis"</span>;
+  <span class="k">private final int</span> yearsExp = <span class="n">6</span>;
+
+  <span class="k">@GetMapping</span>(<span class="s">"/focus"</span>)
+  <span class="k">public</span> <span class="t">List</span>&lt;<span class="t">String</span>&gt; focus() {
+    <span class="k">return</span> List.of(
+      <span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>,
+      <span class="s">"Microservices"</span>, <span class="s">"Fintech"</span>
+    );
+  }
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">01.</span> About Me</h2>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              I'm a results-driven Software Engineer based in the Philippines, focused on building backend
+              systems that banks and financial institutions can depend on. Over the past six years, I've worked
+              across the stack, starting in frontend development and growing into backend architecture,
+              integrations, and production support.
+            </p>
+            <p>
+              At <strong>Exist Software Labs</strong>, I engineer microservices for banking and financial services
+              clients: modernizing legacy core banking APIs, integrating interbank payment gateways, and contributing to
+              <strong>Bancnet ISO 20022</strong> compliance. I also led full-cycle development of the
+              <strong>Miss Universe Philippines Voting Platform</strong>, from design to production.
+            </p>
+            <p>
+              I do my best work in Agile teams. I juggle multiple concurrent projects, work directly with clients
+              to turn business requirements into technical solutions, and write documentation that helps the next engineer.
+            </p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><span class="stat__num" data-count="6">0</span><span class="stat__plus">+</span><span class="stat__label">Years of experience</span></div>
+            <div class="stat"><span class="stat__num" data-count="4">0</span><span class="stat__label">Companies</span></div>
+            <div class="stat"><span class="stat__num" data-count="2">0</span><span class="stat__label">Awards in 2026</span></div>
+            <div class="stat"><span class="stat__num" data-count="2">0</span><span class="stat__label">Certifications</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">02.</span> Technical Skills</h2>
+        <div class="skills">
+          <div class="skill-card reveal">
+            <h3>Languages</h3>
+            <ul class="tags"><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Frameworks &amp; Libraries</h3>
+            <ul class="tags"><li>Spring Boot</li><li>Spring Framework</li><li>Hibernate</li><li>JUnit</li><li>Mockito</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>DevOps &amp; Infrastructure</h3>
+            <ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitLab CI/CD</li><li>Mesosphere DC/OS</li><li>Linux</li><li>Windows</li><li>Bash</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Messaging &amp; Integration</h3>
+            <ul class="tags"><li>ActiveMQ</li><li>RabbitMQ</li><li>REST APIs</li><li>SOAP</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Databases</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>MySQL</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Build &amp; Dev Tools</h3>
+            <ul class="tags"><li>Maven</li><li>Gradle</li><li>SonarQube</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Version Control</h3>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>GitLab</li><li>Bitbucket</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Methodologies &amp; Architecture</h3>
+            <ul class="tags"><li>Microservices</li><li>Agile</li><li>Scrum</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>AI-Assisted Development</h3>
+            <ul class="tags"><li>Claude</li><li>ChatGPT</li><li>GitHub Copilot</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">03.</span> Experience</h2>
+
+        <div class="tabs reveal">
+          <div class="tabs__list" role="tablist" aria-label="Employers">
+            <button role="tab" class="tab is-active" aria-selected="true" aria-controls="job-exist" id="tab-exist">Exist Software Labs</button>
+            <button role="tab" class="tab" aria-selected="false" aria-controls="job-questronix" id="tab-questronix" tabindex="-1">Questronix</button>
+            <button role="tab" class="tab" aria-selected="false" aria-controls="job-packetworx" id="tab-packetworx" tabindex="-1">Packetworx</button>
+            <button role="tab" class="tab" aria-selected="false" aria-controls="job-ayannah" id="tab-ayannah" tabindex="-1">Ayannah</button>
+          </div>
+
+          <div class="tabs__panels">
+            <article role="tabpanel" class="panel is-active" id="job-exist" aria-labelledby="tab-exist">
+              <h3>Software Engineer III <span class="accent">@ Exist Software Labs, Inc.</span></h3>
+              <p class="panel__date mono">Oct 2021 – Present</p>
+              <ul class="bullets">
+                <li>Engineered and maintained scalable backend solutions for Banking and Financial Services clients using Java, Spring Boot, and Microservices architecture.</li>
+                <li>Led migration of legacy core banking APIs to stable, modern versions, improving system reliability and reducing technical debt.</li>
+                <li>Developed backend integration for an interbank payment gateway, enabling seamless transactions for banking clients.</li>
+                <li>Contributed to Bancnet ISO 20022 compliance implementation, integrating the Bancnet payment gateway into a digital banking platform.</li>
+                <li>Spearheaded full-cycle development of the Miss Universe Philippines Voting Platform, from design to production deployment.</li>
+                <li>Provided end-to-end developer support across testing, staging, and production environments, ensuring punctual and stable releases.</li>
+                <li>Authored technical documentation on project specifications and system changes, enabling efficient knowledge transfer.</li>
+                <li>Coordinated directly with clients on planning and implementation, translating business requirements into technical solutions.</li>
+              </ul>
+            </article>
+
+            <article role="tabpanel" class="panel" id="job-questronix" aria-labelledby="tab-questronix" hidden>
+              <h3>Software Developer <span class="accent">@ Questronix Corporation</span></h3>
+              <p class="panel__date mono">Oct 2020 – Sep 2021</p>
+              <ul class="bullets">
+                <li>Outsourced as a Frontend Developer to a digital bank in the Philippines, developing and designing user interfaces for the Business Banking Portal.</li>
+                <li>Built and deployed web application releases across multiple environments (development, staging, production).</li>
+                <li>Investigated and resolved bugs, reducing defect backlog and improving application stability.</li>
+                <li>Executed feature-level development testing, contributing to QA processes and ensuring software quality standards.</li>
+              </ul>
+            </article>
+
+            <article role="tabpanel" class="panel" id="job-packetworx" aria-labelledby="tab-packetworx" hidden>
+              <h3>Application Developer Intern <span class="accent">@ Packetworx Inc.</span></h3>
+              <p class="panel__date mono">Apr 2019 – Jul 2019</p>
+              <ul class="bullets">
+                <li>Developed user interfaces for IoT applications that connected and controlled IoT devices using The Things Network open-source infrastructure.</li>
+                <li>Optimized application UX, improving usability across multiple IoT device management screens.</li>
+              </ul>
+            </article>
+
+            <article role="tabpanel" class="panel" id="job-ayannah" aria-labelledby="tab-ayannah" hidden>
+              <h3>Web Developer Intern <span class="accent">@ Ayannah Business Solutions, Inc.</span></h3>
+              <p class="panel__date mono">Apr 2018 – Jun 2018</p>
+              <ul class="bullets">
+                <li>Trained in frontend development using Knockout.js, JavaScript, HTML, and CSS to build business-facing web applications.</li>
+                <li>Collaborated with cross-functional teams to deliver features and tested usability of existing APIs.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <h3 class="subhead reveal">Highlighted Projects</h3>
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-7 10 7"/></svg>
+            </div>
+            <h4>Bancnet ISO 20022 Integration</h4>
+            <p>Contributed to ISO 20022 compliance by integrating the Bancnet payment gateway into a digital banking platform, bringing it in line with the global financial messaging standard.</p>
+            <ul class="tags tags--small"><li>Java</li><li>Spring Boot</li><li>ISO 20022</li><li>Payments</li></ul>
+          </article>
+          <article class="project reveal">
+            <div class="project__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            </div>
+            <h4>Miss Universe Philippines Voting Platform</h4>
+            <p>Spearheaded full-cycle development of the official voting platform, owning it from system design through production deployment.</p>
+            <ul class="tags tags--small"><li>Full-cycle</li><li>Microservices</li><li>Production</li></ul>
+          </article>
+          <article class="project reveal">
+            <div class="project__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v6H4zM4 14h16v6H4z"/><path d="M8 7h.01M8 17h.01"/></svg>
+            </div>
+            <h4>Core Banking API Modernization</h4>
+            <p>Led the migration of legacy core banking APIs to stable, modern versions, improving reliability and cutting technical debt for banking clients.</p>
+            <ul class="tags tags--small"><li>Migration</li><li>REST</li><li>Banking</li></ul>
+          </article>
+          <article class="project reveal">
+            <div class="project__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 7h10l-3-3M17 17H7l3 3"/></svg>
+            </div>
+            <h4>Interbank Payment Gateway</h4>
+            <p>Developed the backend integration for an interbank payment gateway, enabling seamless transactions for banking clients.</p>
+            <ul class="tags tags--small"><li>Integration</li><li>Messaging</li><li>Fintech</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section class="section section--alt" id="awards">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">04.</span> Awards &amp; Certifications</h2>
+        <div class="awards">
+          <article class="award reveal">
+            <div class="award__badge" aria-hidden="true">🏆</div>
+            <div>
+              <h3>Ultimate Team Player Award</h3>
+              <p class="award__meta mono">Exist Software Labs, Inc. · July 3, 2026</p>
+              <blockquote>“Exemplifying collaboration, reliability, and an unwavering commitment to supporting the success of the team.”</blockquote>
+            </div>
+          </article>
+          <article class="award reveal">
+            <div class="award__badge" aria-hidden="true">⭐</div>
+            <div>
+              <h3>Q1 Outstanding Employee Award</h3>
+              <p class="award__meta mono">Exist Software Labs, Inc. · July 3, 2026</p>
+              <blockquote>“Consistently exceeding expectations through exceptional performance, dedication, and commitment to excellence.”</blockquote>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Courses &amp; Training</h3>
+        <div class="certs">
+          <div class="cert reveal">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.4L7 22l5-3 5 3-1.2-8.6"/></svg>
+            <span>Scrum Foundations Professional Certificate (SFPC)</span>
+          </div>
+          <div class="cert reveal">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.4L7 22l5-3 5 3-1.2-8.6"/></svg>
+            <span>IBM Enterprise Design Thinking Practitioner</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">05.</span> Education</h2>
+        <article class="edu reveal">
+          <div class="edu__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+          </div>
+          <div>
+            <h3>Bachelor of Science in Computer Engineering</h3>
+            <p class="edu__school">Polytechnic University of the Philippines, Sta. Mesa</p>
+            <p class="mono edu__date">2015 – 2020</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--alt contact" id="contact">
+      <div class="container contact__inner reveal">
+        <p class="mono accent">06. What's next?</p>
+        <h2 class="contact__title">Let's work together</h2>
+        <p class="contact__text">
+          I'm always open to discussing backend engineering roles, fintech projects, or new opportunities.
+          Whether you have a question or just want to say hi, my inbox is open.
+        </p>
+        <div class="contact__links">
+          <a href="mailto:genesteodoro@gmail.com" class="btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            genesteodoro@gmail.com
+          </a>
+          <a href="https://linkedin.com/in/genesis-teodoro" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Genesis John U. Teodoro. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
